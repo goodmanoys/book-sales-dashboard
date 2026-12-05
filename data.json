@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:49:15+09:00",
-  "run_at": "2026-12-05T19:49:15+09:00",
+  "updated_at": "2026-12-06T04:19:47+09:00",
+  "run_at": "2026-12-06T04:19:47+09:00",
   "metrics": {
     "kyobo_category": {
       "value": 530,
@@ -15,21 +15,11 @@
     },
     "yes24_sales": {
       "value": 1932,
-      "checked_at": "2026-12-05T19:49:15+09:00",
+      "checked_at": "2026-12-06T04:19:47+09:00",
       "origin": "yes24"
     }
   },
   "history": [
-    {
-      "at": "2026-10-28T23:13:09+09:00",
-      "kyobo_category": 167,
-      "kyobo_overall": 738,
-      "yes24_sales": 4173,
-      "fresh": [
-        "kyobo_category",
-        "yes24_sales"
-      ]
-    },
     {
       "at": "2026-10-29T00:07:43+09:00",
       "kyobo_category": 167,
@@ -5014,9 +5004,18 @@
         "kyobo_category",
         "yes24_sales"
       ]
+    },
+    {
+      "at": "2026-12-06T04:19:47+09:00",
+      "kyobo_category": 530,
+      "kyobo_overall": 738,
+      "yes24_sales": 1932,
+      "fresh": [
+        "yes24_sales"
+      ]
     }
   ],
   "errors": {
-    "kyobo": "HTTP: ValueError: HTTP 200: 본문에서 대상 도서 제목을 확인하지 못함 | 미확인: kyobo_overall"
+    "kyobo": "HTTP: ValueError: HTTP 200: 본문에서 대상 도서 제목을 확인하지 못함 | 브라우저: ValueError: 브라우저에서도 대상 도서 제목이 확인되지 않음 (URL: https://www.kyobobook.co.kr/newborn/kyobonotice.html) | 미확인: kyobo_category, kyobo_overall"
   }
 }
