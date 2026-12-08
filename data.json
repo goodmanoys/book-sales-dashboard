@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T20:40:43+09:00",
-  "run_at": "2026-12-07T20:40:43+09:00",
+  "updated_at": "2026-12-08T11:10:03+09:00",
+  "run_at": "2026-12-08T11:10:03+09:00",
   "metrics": {
     "kyobo_category": {
-      "value": 659,
-      "checked_at": "2026-12-07T20:40:43+09:00",
+      "value": 671,
+      "checked_at": "2026-12-08T11:10:03+09:00",
       "origin": "kyobo"
     },
     "kyobo_overall": {
@@ -14,22 +14,12 @@
       "origin": "kyobo"
     },
     "yes24_sales": {
-      "value": 1866,
-      "checked_at": "2026-12-07T20:40:43+09:00",
+      "value": 1836,
+      "checked_at": "2026-12-08T11:10:03+09:00",
       "origin": "yes24"
     }
   },
   "history": [
-    {
-      "at": "2026-10-29T04:58:51+09:00",
-      "kyobo_category": 170,
-      "kyobo_overall": 738,
-      "yes24_sales": 4275,
-      "fresh": [
-        "kyobo_category",
-        "yes24_sales"
-      ]
-    },
     {
       "at": "2026-10-29T05:57:15+09:00",
       "kyobo_category": 170,
@@ -5009,6 +4999,16 @@
       "kyobo_category": 659,
       "kyobo_overall": 738,
       "yes24_sales": 1866,
+      "fresh": [
+        "kyobo_category",
+        "yes24_sales"
+      ]
+    },
+    {
+      "at": "2026-12-08T11:10:03+09:00",
+      "kyobo_category": 671,
+      "kyobo_overall": 738,
+      "yes24_sales": 1836,
       "fresh": [
         "kyobo_category",
         "yes24_sales"
