@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:55:59+09:00",
-  "run_at": "2026-12-23T01:55:59+09:00",
+  "updated_at": "2026-12-23T07:03:20+09:00",
+  "run_at": "2026-12-23T07:03:20+09:00",
   "metrics": {
     "kyobo_category": {
-      "value": 671,
-      "checked_at": "2026-12-09T21:52:21+09:00",
+      "value": 993,
+      "checked_at": "2026-12-23T07:03:20+09:00",
       "origin": "kyobo"
     },
     "kyobo_overall": {
@@ -15,21 +15,11 @@
     },
     "yes24_sales": {
       "value": 1647,
-      "checked_at": "2026-12-23T01:55:59+09:00",
+      "checked_at": "2026-12-23T07:03:20+09:00",
       "origin": "yes24"
     }
   },
   "history": [
-    {
-      "at": "2026-10-30T23:12:56+09:00",
-      "kyobo_category": 175,
-      "kyobo_overall": 738,
-      "yes24_sales": 4587,
-      "fresh": [
-        "kyobo_category",
-        "yes24_sales"
-      ]
-    },
     {
       "at": "2026-10-31T00:09:14+09:00",
       "kyobo_category": 175,
@@ -4977,9 +4967,19 @@
       "fresh": [
         "yes24_sales"
       ]
+    },
+    {
+      "at": "2026-12-23T07:03:20+09:00",
+      "kyobo_category": 993,
+      "kyobo_overall": 738,
+      "yes24_sales": 1647,
+      "fresh": [
+        "kyobo_category",
+        "yes24_sales"
+      ]
     }
   ],
   "errors": {
-    "kyobo": "HTTP: ValueError: HTTP 200: 본문에서 대상 도서 제목을 확인하지 못함 | 브라우저: ValueError: 교보문고 주간베스트 표시를 찾지 못함 | 미확인: kyobo_category, kyobo_overall"
+    "kyobo": "HTTP: ValueError: HTTP 200: 본문에서 대상 도서 제목을 확인하지 못함 | 미확인: kyobo_overall"
   }
 }
